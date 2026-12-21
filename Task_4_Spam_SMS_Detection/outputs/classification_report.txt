@@ -1,0 +1,13 @@
+Best Model: Linear SVM (Calibrated)
+Test Set Size: 1,032 unique SMS messages (20% stratified split after removing 414 duplicates)
+ROC-AUC: 0.9981 | PR-AUC: 0.9910
+========================================================================
+
+                  precision    recall  f1-score   support
+
+Legitimate (ham)     0.9934    0.9956    0.9945       904
+     Spam (spam)     0.9683    0.9531    0.9606       128
+
+        accuracy                         0.9903      1032
+       macro avg     0.9808    0.9744    0.9776      1032
+    weighted avg     0.9903    0.9903    0.9903      1032

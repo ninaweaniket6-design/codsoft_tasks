@@ -1,0 +1,26 @@
+Term,Weight,Direction
+tok_phone,4.3681,Spam
+tok_url,2.4941,Spam
+call tok_phone,1.4614,Spam
+to tok_phone,1.4216,Spam
+text,1.4034,Spam
+tok_num tok_num,1.3625,Spam
+txt,1.3603,Spam
+tok_currency,1.3503,Spam
+reply,1.3422,Spam
+tones,1.318,Spam
+150p,1.3147,Spam
+service,1.2577,Spam
+ringtone,1.2541,Spam
+mobile,1.1861,Spam
+call,1.1495,Spam
+can,-0.611,Legitimate (Ham)
+yup,-0.603,Legitimate (Ham)
+me,-0.6006,Legitimate (Ham)
+my,-0.588,Legitimate (Ham)
+got,-0.5675,Legitimate (Ham)
+sir,-0.5374,Legitimate (Ham)
+gt,-0.5276,Legitimate (Ham)
+am waiting,-0.5261,Legitimate (Ham)
+lt,-0.5168,Legitimate (Ham)
+am,-0.514,Legitimate (Ham)

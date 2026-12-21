@@ -1,0 +1,7 @@
+Model,Accuracy,Precision (Spam),Recall (Spam),F1 (Spam),ROC-AUC,PR-AUC,5-Fold CV F1,Time (s)
+Linear SVM (Calibrated),0.9903,0.9683,0.9531,0.9606,0.9981,0.991,0.9482,2.8
+Linear SVM (Balanced),0.9893,0.9606,0.9531,0.9569,0.998,0.9904,0.9492,3.3
+Logistic Regression (Balanced),0.9893,0.9606,0.9531,0.9569,0.9982,0.9894,0.9489,2.3
+Multinomial Naive Bayes (alpha=0.1),0.9864,0.9831,0.9062,0.9431,0.9919,0.9756,0.9555,2.2
+Logistic Regression (C=5.0),0.9864,0.9914,0.8984,0.9426,0.9985,0.9911,0.9329,2.68
+Multinomial Naive Bayes (alpha=1.0),0.9758,1.0,0.8047,0.8918,0.9843,0.9615,0.8585,2.15
