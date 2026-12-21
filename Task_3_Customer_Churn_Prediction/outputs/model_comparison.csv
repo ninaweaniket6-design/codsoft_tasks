@@ -1,0 +1,6 @@
+Model,Accuracy,Precision (Churn),Recall (Churn),F1 (Churn),ROC-AUC,PR-AUC,5-Fold CV ROC-AUC,Time (s)
+Gradient Boosting,0.8715,0.7976,0.4939,0.61,0.8706,0.7264,0.8637,18.48
+Random Forest (Balanced),0.8355,0.5819,0.6806,0.6274,0.8653,0.702,0.8599,13.37
+Random Forest,0.87,0.8182,0.4644,0.5925,0.863,0.7065,0.8588,16.67
+Logistic Regression (Balanced),0.714,0.3878,0.7002,0.4991,0.7772,0.4679,0.7662,0.32
+Logistic Regression,0.808,0.5891,0.1867,0.2836,0.7748,0.479,0.7628,0.3
