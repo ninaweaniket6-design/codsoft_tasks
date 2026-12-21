@@ -1,0 +1,6 @@
+data/
+*.zip
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+outputs/test_predictions.csv
